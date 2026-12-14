@@ -132,5 +132,6 @@ export class HolbechScreens {
       renderer.setRenderTarget(previousTarget);
       visibility.forEach(({ object, visible }) => { object.visible = visible; });
     }
+    return true;
   }
 }

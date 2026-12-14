@@ -1,38 +1,38 @@
 {
-  "_easter-egg-state-BUT1qfx5.js": {
-    "file": "assets/easter-egg-state-BUT1qfx5.js",
+  "_easter-egg-state-MKRFncCu.js": {
+    "file": "assets/easter-egg-state-MKRFncCu.js",
     "name": "easter-egg-state",
     "imports": [
       "index.html"
     ]
   },
-  "_easter-interaction-BBvmKHsy.js": {
-    "file": "assets/easter-interaction-BBvmKHsy.js",
+  "_easter-interaction-DDMQkI0d.js": {
+    "file": "assets/easter-interaction-DDMQkI0d.js",
     "name": "easter-interaction",
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
-  "_three-BaonVORo.js": {
-    "file": "assets/three-BaonVORo.js",
+  "_three-CX1z-kbw.js": {
+    "file": "assets/three-CX1z-kbw.js",
     "name": "three"
   },
-  "_youtube-screen-visibility-BBuERCcP.js": {
-    "file": "assets/youtube-screen-visibility-BBuERCcP.js",
+  "_youtube-screen-visibility-DnP69Nlv.js": {
+    "file": "assets/youtube-screen-visibility-DnP69Nlv.js",
     "name": "youtube-screen-visibility",
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "index.html": {
-    "file": "assets/index-Bun4MaYq.js",
+    "file": "assets/index-DutQwWg_.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "imports": [
-      "_three-BaonVORo.js"
+      "_three-CX1z-kbw.js"
     ],
     "dynamicImports": [
       "src/screens/palm-screens.ts",
@@ -67,37 +67,37 @@
     ]
   },
   "src/easter-eggs/coffee-controller.ts": {
-    "file": "assets/coffee-controller-Dz6P6l9c.js",
+    "file": "assets/coffee-controller-Bx_ZR4mG.js",
     "name": "coffee-controller",
     "src": "src/easter-eggs/coffee-controller.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html",
-      "_easter-interaction-BBvmKHsy.js"
+      "_easter-interaction-DDMQkI0d.js"
     ]
   },
   "src/easter-eggs/creeper-controller.ts": {
-    "file": "assets/creeper-controller-DBOfKfI2.js",
+    "file": "assets/creeper-controller-CzXfmWcp.js",
     "name": "creeper-controller",
     "src": "src/easter-eggs/creeper-controller.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html",
-      "_easter-interaction-BBvmKHsy.js",
-      "_easter-egg-state-BUT1qfx5.js"
+      "_easter-interaction-DDMQkI0d.js",
+      "_easter-egg-state-MKRFncCu.js"
     ]
   },
   "src/easter-eggs/salmon-controller.ts": {
-    "file": "assets/salmon-controller-Bdryfsbv.js",
+    "file": "assets/salmon-controller-sGSK2L41.js",
     "name": "salmon-controller",
     "src": "src/easter-eggs/salmon-controller.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html",
-      "_easter-interaction-BBvmKHsy.js"
+      "_easter-interaction-DDMQkI0d.js"
     ]
   },
   "src/fonts/virgil.woff2": {
@@ -105,22 +105,22 @@
     "src": "src/fonts/virgil.woff2"
   },
   "src/games/donkey-kong/donkey-kong-game.ts": {
-    "file": "assets/donkey-kong-game-B19G44HC.js",
+    "file": "assets/donkey-kong-game-DZ4D6K4h.js",
     "name": "donkey-kong-game",
     "src": "src/games/donkey-kong/donkey-kong-game.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/games/invaders/whiteboard-game.ts": {
-    "file": "assets/whiteboard-game-B2kvVQ78.js",
+    "file": "assets/whiteboard-game-DC85LoTF.js",
     "name": "whiteboard-game",
     "src": "src/games/invaders/whiteboard-game.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ],
     "dynamicImports": [
@@ -128,21 +128,21 @@
     ]
   },
   "src/games/runner/tv-game.ts": {
-    "file": "assets/tv-game-BVhuyh8Z.js",
+    "file": "assets/tv-game-C_-gFcU-.js",
     "name": "tv-game",
     "src": "src/games/runner/tv-game.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js"
+      "_three-CX1z-kbw.js"
     ]
   },
   "src/games/tetris/tetris-game.ts": {
-    "file": "assets/tetris-game-HDQ0LyHL.js",
+    "file": "assets/tetris-game-CET08WfG.js",
     "name": "tetris-game",
     "src": "src/games/tetris/tetris-game.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
@@ -156,12 +156,12 @@
     ]
   },
   "src/screens/anja-screens.ts": {
-    "file": "assets/anja-screens-CuU0TuHm.js",
+    "file": "assets/anja-screens-DUhViVox.js",
     "name": "anja-screens",
     "src": "src/screens/anja-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ],
     "assets": [
@@ -170,22 +170,22 @@
     ]
   },
   "src/screens/david-screens.ts": {
-    "file": "assets/david-screens-Dw7_kONm.js",
+    "file": "assets/david-screens-DgQ0GfTv.js",
     "name": "david-screens",
     "src": "src/screens/david-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/screens/gansted-screens.ts": {
-    "file": "assets/gansted-screens-BG9amAMn.js",
+    "file": "assets/gansted-screens-CEpdJMyt.js",
     "name": "gansted-screens",
     "src": "src/screens/gansted-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ],
     "assets": [
@@ -194,12 +194,12 @@
     ]
   },
   "src/screens/henrik-screens.ts": {
-    "file": "assets/henrik-screens-CmbQspYk.js",
+    "file": "assets/henrik-screens-yd8gjjCU.js",
     "name": "henrik-screens",
     "src": "src/screens/henrik-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ],
     "assets": [
@@ -207,84 +207,84 @@
     ]
   },
   "src/screens/holbech-screens.ts": {
-    "file": "assets/holbech-screens-C3mnn6B6.js",
+    "file": "assets/holbech-screens-BTYOx28T.js",
     "name": "holbech-screens",
     "src": "src/screens/holbech-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/screens/jesper-screen.ts": {
-    "file": "assets/jesper-screen-D1HlVfKW.js",
+    "file": "assets/jesper-screen-CFw3qhT2.js",
     "name": "jesper-screen",
     "src": "src/screens/jesper-screen.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html",
-      "_easter-egg-state-BUT1qfx5.js"
+      "_easter-egg-state-MKRFncCu.js"
     ]
   },
   "src/screens/lars-screens.ts": {
-    "file": "assets/lars-screens-CYaf7EJN.js",
+    "file": "assets/lars-screens-UEKCXD6l.js",
     "name": "lars-screens",
     "src": "src/screens/lars-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/screens/nicolai-screens.ts": {
-    "file": "assets/nicolai-screens-BaQuHPnW.js",
+    "file": "assets/nicolai-screens-CmVizkEv.js",
     "name": "nicolai-screens",
     "src": "src/screens/nicolai-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/screens/palm-screens.ts": {
-    "file": "assets/palm-screens-C2_jYQNI.js",
+    "file": "assets/palm-screens-B-hC88qJ.js",
     "name": "palm-screens",
     "src": "src/screens/palm-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/screens/spotify-screen.ts": {
-    "file": "assets/spotify-screen-Bm64CbEw.js",
+    "file": "assets/spotify-screen-v2lF5A-m.js",
     "name": "spotify-screen",
     "src": "src/screens/spotify-screen.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
-      "_youtube-screen-visibility-BBuERCcP.js"
+      "_three-CX1z-kbw.js",
+      "_youtube-screen-visibility-DnP69Nlv.js"
     ]
   },
   "src/screens/thrane-screens.ts": {
-    "file": "assets/thrane-screens-CWDKTTW5.js",
+    "file": "assets/thrane-screens-BcQco9QV.js",
     "name": "thrane-screens",
     "src": "src/screens/thrane-screens.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
+      "_three-CX1z-kbw.js",
       "index.html"
     ]
   },
   "src/screens/youtube-screen.ts": {
-    "file": "assets/youtube-screen-DBjEL85u.js",
+    "file": "assets/youtube-screen-BM0P7p8P.js",
     "name": "youtube-screen",
     "src": "src/screens/youtube-screen.ts",
     "isDynamicEntry": true,
     "imports": [
-      "_three-BaonVORo.js",
-      "_youtube-screen-visibility-BBuERCcP.js"
+      "_three-CX1z-kbw.js",
+      "_youtube-screen-visibility-DnP69Nlv.js"
     ]
   },
   "src/textures/images/1000mods-cheat-death.webp": {

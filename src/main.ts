@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import './style.css';
+import { officeRenderer } from './scene/office-renderer.mjs';
 import { loadQueue, onAssetChange, updateImagePriorities } from './textures/image-assets';
 import { createOffice } from './office/model';
 import { Navigation, type View } from './navigation/navigation';
@@ -39,6 +40,7 @@ sun.shadow.normalBias = 0.035;
 sun.shadow.bias = -.00015;
 sun.shadow.radius = 3;
 scene.add(sun);
+const renderOffice = officeRenderer(renderer, scene, camera, sun);
 const modelStart = performance.now();
 const model = createOffice();
 const modelMs = performance.now() - modelStart;
@@ -189,11 +191,11 @@ renderer.setAnimationLoop(now => {
   if (creeper.value?.update(dt)) needsRender = true;
   if (needsRender || !previousPosition.equals(camera.position) || !previousRotation.equals(camera.quaternion)) {
     if (measuring) renderer.info.reset();
-    model.holbechScreens.value?.render(renderer, scene, model.walls, model.roofs, visitor);
+    const monitorRendered = model.holbechScreens.value?.render(renderer, scene, model.walls, model.roofs, visitor);
     const offscreenCalls = measuring ? renderer.info.render.calls : 0;
     if (measuring) renderer.info.reset();
     const renderStart = measuring ? performance.now() : 0;
-    renderer.render(scene, camera);
+    renderOffice(monitorRendered);
     if (measuring && metrics.frames.length < 1000) metrics.frames.push({ time: performance.now(), cpu: performance.now() - renderStart, offscreenCalls, ...renderer.info.render, memory: { ...renderer.info.memory } });
     if (firstFrame) { firstFrame = false; requestAnimationFrame(() => { metrics.firstFrame = performance.now(); loadQueue.release(); }); }
     previousPosition.copy(camera.position); previousRotation.copy(camera.quaternion); needsRender = false;

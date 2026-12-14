@@ -4,6 +4,7 @@ import { spaceInvaders, hallway, doorway, restrooms, minecraft, meeting2, kitche
 import { placements } from './placement.mjs';
 import { slab, partition, roof, floorLabel, type CutawayWall } from '../scene/architecture';
 import { mesh, box, cylinder, rod } from '../scene/geometry';
+import { instanceStatic } from '../scene/static-instances.mjs';
 import { createRestrooms } from './restrooms';
 import { plant } from '../scene/plants';
 import { createMinecraft } from './minecraft';
@@ -157,8 +158,9 @@ export function createOffice() {
   furniture.scale.set(fit.sx, 1, fit.sz); furniture.position.set(fit.x, 0, fit.z);
   meetingArea(furniture); lounge(furniture); lamps(furniture);
   const whiteboard = details(furniture);
+  instanceStatic(furniture);
   for (const [x, rotation, inside] of [[-.1, 0, 1], [7.858, Math.PI, -1]]) {
-    const wall = windowWall(); wall.position.set(x, 0, 3.1025);
+    const wall = windowWall(); instanceStatic(wall); wall.position.set(x, 0, 3.1025);
     wall.rotation.y = rotation; wall.scale.z = 6.205 / 7; office.add(wall);
     walls.push({ group: wall, axis: 'x', position: x, inside });
   }
@@ -186,6 +188,7 @@ export function createOffice() {
   box(fittings, .008, .32, .24, 5.085, 1.58, 8.65, m.screen, .005);
   const greenLight = new THREE.MeshStandardMaterial({ color: '#50d899', emissive: '#31c488', emissiveIntensity: .6 });
   box(fittings, .009, .32, .008, 5.09, 1.58, 8.51, greenLight);
+  instanceStatic(fittings);
   const foyerDoor = new THREE.Group(); office.add(foyerDoor);
   foyerDoor.position.set(6.1, 0, restrooms.entrance.minZ); foyerDoor.rotation.y = Math.PI / 2;
   box(foyerDoor, .9, 2.15, .05, .45, 1.075, 0, m.white, .008);
@@ -216,6 +219,9 @@ export function createOffice() {
     const p = placements[name]; parent.scale.set(p.sx, 1, p.sz); parent.position.set(p.x, 0, p.z);
     const result = create(parent);
     if ('coffee' in result && result.coffee instanceof THREE.Group) coffee = result.coffee;
+    const boundaries = [...result.walls.map(wall => wall.group), result.roof];
+    instanceStatic(parent, { boundaries: name === 'kitchen' ? [...boundaries, coffee] : boundaries });
+    for (const boundary of boundaries) instanceStatic(boundary);
     for (const wall of result.walls) wall.position = wall.position * (wall.axis === 'x' ? p.sx : p.sz) + p[wall.axis];
     walls.push(...result.walls); roofs.push(result.roof);
   }

@@ -1,7 +1,8 @@
 {
-  "assets/index-Bun4MaYq.js": [
+  "assets/index-DutQwWg_.js": [
     "\u0000vite/modulepreload-polyfill.js",
     "/src/style.css",
+    "/src/scene/office-renderer.mjs",
     "/src/loading/load-queue.mjs",
     "/src/loading/asset-cache.mjs",
     "/src/loading/feature-triggers.mjs",
@@ -13,6 +14,7 @@
     "/src/scene/geometry-cache.mjs",
     "/src/scene/geometry.ts",
     "/src/scene/architecture.ts",
+    "/src/scene/static-instances.mjs",
     "/src/office/lobby-layout.mjs",
     "/src/office/workspace-layout.mjs",
     "/src/office/day21-layout.mjs",
@@ -26,7 +28,6 @@
     "/src/textures/proximity-wallpaper.mjs",
     "/src/textures/images/martin-youtube-preview.webp",
     "/src/textures/youtube-wallpaper.ts",
-    "/src/scene/static-instances.mjs",
     "/src/loading/lazy-feature.mjs",
     "/src/screens/lazy-screens.ts",
     "/src/textures/images/thrane-pixel-pinup.webp",
@@ -55,32 +56,32 @@
     "/src/main.ts",
     "/index.html"
   ],
-  "assets/anja-screens-CuU0TuHm.js": [
+  "assets/anja-screens-DUhViVox.js": [
     "/src/textures/images/anja-fridge-webcam.webp",
     "/src/textures/images/anja-elevator-webcam.webp",
     "/src/screens/anja-screens.ts"
   ],
-  "assets/coffee-controller-Dz6P6l9c.js": [
+  "assets/coffee-controller-Bx_ZR4mG.js": [
     "/src/easter-eggs/coffee-controller.ts"
   ],
-  "assets/creeper-controller-DBOfKfI2.js": [
+  "assets/creeper-controller-CzXfmWcp.js": [
     "/src/easter-eggs/creeper-controller.ts"
   ],
-  "assets/david-screens-Dw7_kONm.js": [
+  "assets/david-screens-DgQ0GfTv.js": [
     "/src/screens/david-screens.ts"
   ],
-  "assets/donkey-kong-game-B19G44HC.js": [
+  "assets/donkey-kong-game-DZ4D6K4h.js": [
     "/src/games/donkey-kong/donkey-kong.mjs",
     "/src/games/donkey-kong/donkey-kong-model.ts",
     "/src/games/donkey-kong/donkey-kong-game.ts"
   ],
-  "assets/easter-egg-state-BUT1qfx5.js": [
+  "assets/easter-egg-state-MKRFncCu.js": [
     "/src/easter-eggs/easter-egg-state.mjs"
   ],
-  "assets/easter-interaction-BBvmKHsy.js": [
+  "assets/easter-interaction-DDMQkI0d.js": [
     "/src/easter-eggs/easter-interaction.ts"
   ],
-  "assets/gansted-screens-BG9amAMn.js": [
+  "assets/gansted-screens-CEpdJMyt.js": [
     "/src/textures/images/gansted-spotify-half.png",
     "/src/textures/images/gansted-website-flowchart.webp",
     "/src/screens/gansted-screens.ts"
@@ -88,49 +89,49 @@
   "assets/head-camera-browser-CE7mejaJ.js": [
     "/src/input/head-camera-browser.ts"
   ],
-  "assets/henrik-screens-CmbQspYk.js": [
+  "assets/henrik-screens-yd8gjjCU.js": [
     "/src/textures/images/1000mods-cheat-death.webp",
     "/src/screens/henrik-screens.ts"
   ],
-  "assets/holbech-screens-C3mnn6B6.js": [
+  "assets/holbech-screens-BTYOx28T.js": [
     "/src/screens/holbech-screens.ts"
   ],
-  "assets/jesper-screen-D1HlVfKW.js": [
+  "assets/jesper-screen-CFw3qhT2.js": [
     "/src/screens/jesper-screen.ts"
   ],
-  "assets/lars-screens-CYaf7EJN.js": [
+  "assets/lars-screens-UEKCXD6l.js": [
     "/src/screens/lars-screens.ts"
   ],
-  "assets/nicolai-screens-BaQuHPnW.js": [
+  "assets/nicolai-screens-CmVizkEv.js": [
     "/src/screens/nicolai-screens.ts"
   ],
-  "assets/palm-screens-C2_jYQNI.js": [
+  "assets/palm-screens-B-hC88qJ.js": [
     "/src/screens/palm-screens.ts"
   ],
-  "assets/salmon-controller-Bdryfsbv.js": [
+  "assets/salmon-controller-sGSK2L41.js": [
     "/src/easter-eggs/salmon-controller.ts"
   ],
-  "assets/spotify-screen-Bm64CbEw.js": [
+  "assets/spotify-screen-v2lF5A-m.js": [
     "/src/screens/spotify-screen.ts"
   ],
-  "assets/tetris-game-HDQ0LyHL.js": [
+  "assets/tetris-game-CET08WfG.js": [
     "/src/games/tetris/tetris.mjs",
     "/src/games/tetris/tetris-screen.ts",
     "/src/games/tetris/tetris-game.ts"
   ],
-  "assets/thrane-screens-CWDKTTW5.js": [
+  "assets/thrane-screens-BcQco9QV.js": [
     "/src/screens/thrane-screens.ts"
   ],
-  "assets/three-BaonVORo.js": [
+  "assets/three-CX1z-kbw.js": [
     "/node_modules/.pnpm/three@0.186.1/node_modules/three/build/three.core.js",
     "/node_modules/.pnpm/three@0.186.1/node_modules/three/build/three.module.js"
   ],
-  "assets/tv-game-BVhuyh8Z.js": [
+  "assets/tv-game-C_-gFcU-.js": [
     "/src/games/runner/runner.mjs",
     "/src/games/runner/runner-screen.ts",
     "/src/games/runner/tv-game.ts"
   ],
-  "assets/whiteboard-game-B2kvVQ78.js": [
+  "assets/whiteboard-game-DC85LoTF.js": [
     "/src/games/invaders/invaders.mjs",
     "/src/games/invaders/whiteboard-play.mjs",
     "/src/games/invaders/invaders-screen.ts",
@@ -140,10 +141,10 @@
     "/src/input/head-camera.ts",
     "/src/games/invaders/whiteboard-game.ts"
   ],
-  "assets/youtube-screen-DBjEL85u.js": [
+  "assets/youtube-screen-BM0P7p8P.js": [
     "/src/screens/youtube-screen.ts"
   ],
-  "assets/youtube-screen-visibility-BBuERCcP.js": [
+  "assets/youtube-screen-visibility-DnP69Nlv.js": [
     "/node_modules/.pnpm/three@0.186.1/node_modules/three/examples/jsm/renderers/CSS3DRenderer.js",
     "/src/scene/visibility-objects.mjs",
     "/src/screens/youtube-screen-visibility.mjs"
